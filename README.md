@@ -1,4 +1,4 @@
-# MetricMind — Agentic Semantic BI Engine
+# MetricMind — Governed Semantic BI Engine
 
 ## Executive summary
 MetricMind is a portfolio MVP for governed conversational business intelligence. A business user asks a natural-language question, the system maps the request to approved business metrics and dimensions, retrieves the corresponding analytical result, and presents a concise business explanation with charts.
@@ -103,3 +103,10 @@ MetricMind_Project/
 4. Natural-language root-cause analysis.
 5. Authentication and row-level security.
 6. Deployment to a cloud platform.
+
+
+
+
+
+
+
